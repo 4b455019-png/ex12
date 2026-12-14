@@ -1,4 +1,38 @@
-<!DOCTYPE html>
-<html>
-<head>
-<meta charset="UTF-8">
+<form>
+<table border=1>
+<caption>訂購單</caption>
+<tr>
+  <td>品名</td><td>圖片</td><td>單價</td><td>數量</td><td>小計</td>
+</tr>
+<tr>
+  <td>西瓜</td>
+  <td><img src='pic1.jpg'></td>
+  <td><p id='p1'>100</p></td>
+  <td><input id='q1' name='q1' type='number' onchange='calc();'></td>
+  <td><p id='s1'>0</p></td>
+</tr>
+<tr>
+  <td>合計</td><td colspan=3><td><p id='total'>0</p></td>
+</tr>
+</table>
+<input type='submit'>
+</form>
+
+<script>
+function calc()
+	{
+  // 取得單價及數量
+  let price1    = Number(document.getElementById("p1").innerText);
+  let quantity1 = Number(document.getElementById("q1").value);
+
+  // 計算小計、總計
+  let subtotal1 = price1 * quantity1;
+  let total     = subtotal1;
+  
+  // 顯示小計
+  document.getElementById("s1").innerText = subtotal1;
+
+  // 顯示總計
+  document.getElementById("total").innerText = total;
+  }    
+</script>
