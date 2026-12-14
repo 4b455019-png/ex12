@@ -16,7 +16,7 @@
 
 <tr>
   <td>夏以晝 香水</td>
-  <td><img src='img.蘋果香水.jpg'></td>
+  <td><img src='img/蘋果香水.jpg'></td>
   <td><p id='p1'>100</p></td>
   <td><input id='q1' name='q1' type='number' onchange='calc();'></td>
   <td><p id='s1'>0</p></td>
@@ -24,7 +24,7 @@
 
 <tr>
   <td>黎深 香水</td>
-  <td><img src='img.茉莉香水.jpg'></td>
+  <td><img src='img/茉莉香水.jpg'></td>
   <td><p id='p1'>100</p></td>
   <td><input id='q1' name='q1' type='number' onchange='calc();'></td>
   <td><p id='s1'>0</p></td>
@@ -32,7 +32,7 @@
 
 <tr>
   <td>祁煜 香水</td>
-  <td><img src='img.賽壬香水.jpg'></td>
+  <td><img src='img/賽壬香水.jpg'></td>
   <td><p id='p1'>100</p></td>
   <td><input id='q1' name='q1' type='number' onchange='calc();'></td>
   <td><p id='s1'>0</p></td>
